@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi there, I'm Rayansh Jaiswal 👋
+### Welcome to my GitHub!
+I'm Rayansh Jaiswal, a Computer Science student at VIT Bhopal. I'm quite interested in developing software and exploring the artificial intelligence space.
 
-<!--
-**rayanshop/rayanshop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**What I hope to learn:**
+During my time in this program, I hope to deepen my understanding of Artificial Intelligence, Machine Learning, and Python programming to eventually build highly efficient and innovative software solutions.
 
-Here are some ideas to get you started:
+### 🔭 What I'm working on
+* **Core Concepts:** Deepening my knowledge in Data Structures and Algorithms.
+* **Programming:** Developing clean, efficient, and well-written code, especially in Python.
+* **Next-Gen Tech:** Exploring the space of Machine Learning and Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technologies and Interests
+* **Languages:** Python, C/C++
+* **Interests:** Machine Learning, AI, Software Development, High Performance Computing, etc.
+
+### 📫 Want to get in touch?
+* **LinkedIn:** [Your LinkedIn Profile URL]
+* **Portfolio:** [Your Website/Portfolio URL]
+* **Email:** [Your Email Address]
+
+---
+⭐️ *Thanks for stopping by!*
