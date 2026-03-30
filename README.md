@@ -14,10 +14,6 @@ During my time in this program, I hope to deepen my understanding of Artificial 
 * **Languages:** Python, C/C++
 * **Interests:** Machine Learning, AI, Software Development, High Performance Computing, etc.
 
-### 📫 Want to get in touch?
-* **LinkedIn:** [Your LinkedIn Profile URL]
-* **Portfolio:** [Your Website/Portfolio URL]
-* **Email:** [Your Email Address]
 
 ---
 ⭐️ *Thanks for stopping by!*
